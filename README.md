@@ -2,14 +2,15 @@
 
 Samuel Nartey Amewuga - 22446701
 
-Repository: REPO_LINK_HERE
+Repository: https://github.com/nartylee/dcit201-assignment2-php-22446701
 
 ## How to run
 php q1-encapsulation/index.php
 php q2-inheritance/index.php
 php q3-polymorphism/index.php
-cd q4-abstraction; php index.php
-
+cd q4-abstraction
+php index.php
+cd ..
 ## Q1 Encapsulation
 Output:
 bool(true)
