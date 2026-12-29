@@ -11,6 +11,7 @@ php q3-polymorphism/index.php
 cd q4-abstraction
 php index.php
 cd ..
+
 ## Q1 Encapsulation
 Output:
 bool(true)
